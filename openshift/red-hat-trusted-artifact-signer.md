@@ -11,6 +11,9 @@ Trusted Artifact Signer provides a transparent, auditable system for signing sof
 ## Why do I need it?
 Without cryptographic signing, there's no reliable way to prove a container image, binary, or commit is actually the one your team built and approved — opening the door to supply chain attacks. Trusted Artifact Signer closes that gap with a verifiable, auditable signature and provenance trail for every artifact, using an open approach already adopted across major open source ecosystems.
 
+## Can I try it?
+Trusted Artifact Signer is typically evaluated as part of the **[Advanced Developer Suite trial](https://www.redhat.com/en/products/trials)** (60 days) or via a sales-assisted evaluation. See the [developers.redhat.com Trusted Artifact Signer page](https://developers.redhat.com/products/trusted-artifact-signer), or **[contact Red Hat sales](https://www.redhat.com/en/contact)** for a guided trial.
+
 ## Where do I get it?
 Available standalone or bundled (with Red Hat Developer Hub and Red Hat Trusted Profile Analyzer) as part of **Red Hat Advanced Developer Suite**. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

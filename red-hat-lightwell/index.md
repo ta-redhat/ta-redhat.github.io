@@ -16,6 +16,9 @@ It's most relevant for:
 - Large enterprises and regulated industries
 - Any organization where upgrades routinely get blocked by compatibility, certification, or change-control requirements
 
+## Can I try it?
+Lightwell does not currently list a public self-serve sandbox or 60-day trial on the [product trials center](https://www.redhat.com/en/products/trials) — access is via annual subscription (Network or Clearinghouse). **[Contact Red Hat sales](https://www.redhat.com/en/contact)** to discuss an evaluation. IBM and Red Hat have also announced **no-charge Lightwell access for eligible U.S. universities, NGOs, and think tanks** (see the [Lightwell product page](https://www.redhat.com/en/lightwell)). Related free starting points: **[Red Hat Hardened Images](https://www.redhat.com/en/products/hardened-images)** (free catalog) and the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** for adjacent OpenShift supply-chain tooling.
+
 ## Where do I get it?
 Lightwell is not sold through the self-serve Red Hat Store — Red Hat's own guidance is to start by talking to sales to determine whether it's relevant to your environment and which tier (Network or Clearinghouse) fits. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

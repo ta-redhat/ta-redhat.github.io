@@ -11,6 +11,9 @@ Developer Hub centralizes technology resources and "golden path" software templa
 ## Why do I need it?
 As an engineering organization grows, developers waste time figuring out which tools, templates, and standards to use — without a shared portal, every team reinvents its own inconsistent approach. Developer Hub gives everyone one place to start from, enforcing governance and best practices by default and keeping new projects aligned from day one.
 
+## Can I try it?
+Yes — Developer Hub appears in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** activities, and a dedicated **[60-day Developer Hub trial](https://www.redhat.com/en/products/trials)** is listed on the product trials center. See also the [Developer Hub page on developers.redhat.com](https://developers.redhat.com/products/rhdh).
+
 ## Where do I get it?
 Available standalone or bundled as the developer-portal component of **Red Hat Advanced Developer Suite**. A product trial is available. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

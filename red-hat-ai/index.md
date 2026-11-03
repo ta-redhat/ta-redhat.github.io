@@ -17,6 +17,12 @@ It's most relevant if you're:
 - Building agentic AI applications and need governance/traceability over what those agents can access
 - Operating under data sovereignty requirements that require on-premise or disconnected deployment
 
+## Can I try it?
+Yes — Red Hat AI products have several no-cost paths (see also the [Red Hat AI developer page](https://developers.redhat.com/products/red-hat-ai) and the [product trials center](https://www.redhat.com/en/products/trials)):
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted access to **OpenShift AI** (Jupyter, model serving, pipelines) with no install.
+- **60-day self-managed trials** for **AI Enterprise**, **AI Inference**, and **OpenShift AI** (OpenShift AI trial also includes an OpenShift Container Platform entitlement if you need a cluster).
+
 ## Where do I get it?
 Red Hat AI's products are not sold through the self-serve Red Hat Store — they're enterprise subscriptions with usage-based licensing (e.g., per-node for AI Enterprise, per-accelerator for AI Inference and Enterprise Linux AI). To get pricing or determine which product(s) fit your environment, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact). You can also review the individual product pages (AI Enterprise, AI Inference, OpenShift AI) and the Red Hat AI Subscription Guide to understand licensing before reaching out.
 

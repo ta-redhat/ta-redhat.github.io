@@ -11,6 +11,12 @@ Lightspeed continuously analyzes your Ansible Automation Platform infrastructure
 ## Why do I need it?
 As your automation estate grows, the platform itself becomes critical infrastructure — if it's unhealthy or vulnerable, everything depending on it is at risk. Lightspeed for automation gives you that missing visibility, and — paired with Event-Driven Ansible — a way to resolve many issues automatically instead of reactively.
 
+## Can I try it?
+Yes — Lightspeed for Automation ships with Ansible Automation Platform. Try the platform (and its Lightspeed capabilities) via:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted Ansible environment.
+- **[60-day Ansible Automation Platform trial](https://www.redhat.com/en/products/trials)**: self-managed install; activate the Lightspeed service as part of the trial flow.
+
 ## Where do I get it?
 Red Hat Lightspeed for automation requires an Ansible Automation Platform subscription. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

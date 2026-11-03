@@ -16,6 +16,12 @@ Manually applying configuration across many clusters is slow and error-prone, an
 
 Matters most once you're managing more than one cluster or need a clear audit trail.
 
+## Can I try it?
+Yes — OpenShift GitOps is typically tried as part of OpenShift itself:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted OpenShift cluster with operators available.
+- **[OpenShift Local](https://developers.redhat.com/products/openshift-local)** or a **[60-day OpenShift trial](https://www.redhat.com/en/products/trials)** for a self-managed cluster where you can enable the GitOps operator.
+
 ## Where do I get it?
 Included as a feature of Red Hat OpenShift — install the operator from OperatorHub. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

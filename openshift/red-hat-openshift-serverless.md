@@ -11,6 +11,9 @@ Built on the open source **Knative** project, OpenShift Serverless provides seve
 ## Why do I need it?
 Provisioning and maintaining servers for workloads that only run occasionally wastes infrastructure spend and developer time. OpenShift Serverless scales your application to match actual demand automatically — down to zero when idle — while developers keep writing code the way they already do.
 
+## Can I try it?
+Yes — OpenShift Serverless is included in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30-day hosted cluster). You can also enable it on **[OpenShift Local](https://developers.redhat.com/products/openshift-local)** or via a **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**.
+
 ## Where do I get it?
 Included with Red Hat OpenShift — install the operator from OperatorHub. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

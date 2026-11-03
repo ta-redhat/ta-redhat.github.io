@@ -11,6 +11,9 @@ A lightweight client runs on each RHEL host and reports system data to Red Hat L
 ## Why do I need it?
 Across a large RHEL estate, manually checking every system for misconfigurations or vulnerabilities isn't realistic — problems surface only after they've caused damage. Lightspeed flips that around: continuous, proactive visibility into exactly which systems are at risk and why, already included in your subscription.
 
+## Can I try it?
+Yes — Lightspeed for RHEL (including the GenAI command-line assistant) is included with the **[60-day RHEL product trial](https://www.redhat.com/en/products/trials)** and with no-cost **[Red Hat Developer](https://developers.redhat.com/products/rhel/overview)** RHEL entitlements. Once you have an active RHEL subscription or trial, Lightspeed is available through the Hybrid Cloud Console / Customer Portal without a separate signup.
+
 ## Where do I get it?
 Red Hat Lightspeed for RHEL is included at no extra cost with any Red Hat Enterprise Linux subscription — there's nothing separate to buy. If you don't have a RHEL subscription yet, see the main **RHEL** entry in this project, or **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

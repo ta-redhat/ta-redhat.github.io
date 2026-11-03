@@ -11,6 +11,12 @@ Built on the open source **Istio**, **Envoy**, and **Kiali** projects, OpenShift
 ## Why do I need it?
 Once an app has more than a few microservices, implementing consistent security, retries, and observability in every service's code becomes impractical — and inconsistent implementations become a real risk. Service Mesh applies those policies uniformly at the infrastructure layer instead, supporting zero-trust networking at scale regardless of language.
 
+## Can I try it?
+Yes — try Service Mesh as part of OpenShift:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted OpenShift cluster.
+- **[OpenShift Local](https://developers.redhat.com/products/openshift-local)** or a **[60-day OpenShift trial](https://www.redhat.com/en/products/trials)** where you can install the Service Mesh operators.
+
 ## Where do I get it?
 Included with Red Hat OpenShift — install the operator from OperatorHub. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

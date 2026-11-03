@@ -11,6 +11,9 @@ AI Inference is built on two open source engines: **vLLM**, which maximizes infe
 ## Why do I need it?
 Running AI models in production is often more expensive and slower than it needs to be if the serving layer isn't optimized — inefficient GPU usage means higher bills and slower responses. AI Inference gives you the operational control to run models faster and cheaper, on the accelerator and cloud of your choice, instead of overpaying for underutilized GPU capacity.
 
+## Can I try it?
+Yes — a **[60-day Red Hat AI Inference trial](https://www.redhat.com/en/products/trials)** is listed on the product trials center (vLLM-based runtime, llm-d distributed inference, and access to Red Hat's optimized model repository on Hugging Face). Requires a Red Hat account; wait 90 days after a prior Inference trial expires before starting another.
+
 ## Where do I get it?
 Red Hat AI Inference is available as a standalone product (licensed per accelerator/GPU) or included within Red Hat AI Enterprise and Red Hat OpenShift AI. It's not sold through the self-serve Red Hat Store. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

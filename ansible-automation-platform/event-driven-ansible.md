@@ -11,6 +11,12 @@ You define **Ansible Rulebooks** — conditional "if-this-then-that" instruction
 ## Why do I need it?
 Most IT operations still rely on a person noticing an alert and manually fixing it — adding delay and inconsistency, especially at scale or at 2 a.m. Event-Driven Ansible removes that bottleneck for well-understood problems: a known alert pattern triggers an immediate, consistent remediation every time, freeing your team for issues that need real judgment.
 
+## Can I try it?
+Yes — Event-Driven Ansible is included with Ansible Automation Platform, so you can try it through the same paths:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted Ansible environment with no install.
+- **[60-day Ansible Automation Platform trial](https://www.redhat.com/en/products/trials)**: full self-managed install on your own infrastructure.
+
 ## Where do I get it?
 Event-Driven Ansible is included with your Ansible Automation Platform subscription at no additional cost — there's nothing separate to purchase. If you don't yet have Ansible Automation Platform, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

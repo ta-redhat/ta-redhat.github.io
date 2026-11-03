@@ -15,6 +15,9 @@ Developers are under pressure to ship fast, but that runs against rising open so
 - Background governance, automated signing, and SBOM/CVE tracking enforce policy without manual bottlenecks
 - Automatically turns a Lightwell-identified vulnerability into a deployed fix
 
+## Can I try it?
+Yes — a **[60-day Advanced Developer Suite trial](https://www.redhat.com/en/products/trials)** is available from the product trials center (self-supported). Related pieces are also reachable via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (e.g. Developer Hub, Dev Spaces) and the separate **[Developer Hub 60-day trial](https://www.redhat.com/en/products/trials)**.
+
 ## Where do I get it?
 Supports deployment on OpenShift clusters (including ROSA and Azure Red Hat OpenShift) and other Kubernetes providers. A sales-assisted product trial is available. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

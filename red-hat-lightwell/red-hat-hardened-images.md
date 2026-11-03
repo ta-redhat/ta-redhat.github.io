@@ -11,6 +11,9 @@ Each image contains only the specific files an application actually needs to run
 ## Why do I need it?
 Teams building images from general-purpose bases spend significant time chasing scanner noise — vulnerabilities in packages the app doesn't even use. Hardened Images starts from a minimal, pre-hardened, pre-documented image instead, with a verifiable SBOM and provenance trail built in.
 
+## Can I try it?
+Yes — Hardened Images is a **free catalog**. Start from the [Hardened Images product page](https://www.redhat.com/en/products/hardened-images) and the [developers.redhat.com](https://developers.redhat.com/) "Streamlined images" / Hardened Images materials — no paid trial signup is required to begin using the trusted micro-sized images.
+
 ## Where do I get it?
 Red Hat Hardened Images are free to use. Browse and pull images directly from the catalog: [https://images.redhat.com/](https://images.redhat.com/), or learn more at [https://www.redhat.com/en/products/hardened-images](https://www.redhat.com/en/products/hardened-images).
 

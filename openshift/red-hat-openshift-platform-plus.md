@@ -11,6 +11,14 @@ Platform Plus includes everything in OpenShift Container Platform, plus **Red Ha
 ## Why do I need it?
 A single OpenShift cluster can't do it all — real enterprise use needs multicluster management, security, and registry capabilities, and sourcing those separately means extra procurement and inconsistent tooling. Platform Plus bundles what most organizations need anyway into one subscription with one support relationship.
 
+## Can I try it?
+There isn't a single "Platform Plus" sandbox button, but you can evaluate its pieces:
+
+- Start with a **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)** or the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** for the core platform.
+- Separate **60-day trials** are also listed on the [product trials center](https://www.redhat.com/en/products/trials) for Advanced Cluster Management, Advanced Cluster Security, and Quay — the main add-ons bundled in Platform Plus.
+
+For a guided Platform Plus evaluation, **[contact Red Hat sales](https://www.redhat.com/en/contact)**.
+
 ## Where do I get it?
 Not sold through the self-serve Red Hat Store; pricing varies by sizing and subscription choice. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

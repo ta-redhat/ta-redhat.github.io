@@ -17,6 +17,16 @@ It's particularly valuable if you need to:
 - Deploy AI/agentic workloads consistently across hybrid cloud
 - Get built-in CI/CD and observability instead of assembling it from scratch
 
+## Can I try it?
+Yes — OpenShift has several no-cost and low-friction paths:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted minimal OpenShift cluster in the browser (includes Pipelines, Dev Spaces, Serverless, Virtualization, OpenShift AI, and more) — no install.
+- **[OpenShift Local](https://developers.redhat.com/products/openshift-local)**: free single-node OpenShift cluster you run on your laptop (Linux, macOS, or Windows).
+- **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**: self-supported subscription to install and evaluate on your own infrastructure.
+- Managed editions also offer evaluation paths (OpenShift Dedicated trial; ROSA/ARO pay-as-you-go) — see those product pages and the [product trials center](https://www.redhat.com/en/products/trials).
+
+Start from the [OpenShift developer page](https://developers.redhat.com/products/openshift).
+
 ## Where do I get it?
 OpenShift is not sold through the self-serve Red Hat Store — purchasing typically goes through a sales conversation or a cloud marketplace. To get started, you can **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact), purchase through a **cloud marketplace** (OpenShift is available as a managed service on partner clouds such as Google Cloud), or work through a Red Hat partner. No-cost trials and pay-as-you-go options are also available for evaluation before committing to a subscription.
 

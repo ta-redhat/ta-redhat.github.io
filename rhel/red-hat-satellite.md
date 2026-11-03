@@ -15,6 +15,9 @@ Patching a handful of RHEL servers by hand is manageable; doing it for a large f
 - With verifiable supply-chain trust
 - Full visibility into your organization's security posture
 
+## Can I try it?
+Yes — Satellite access is included with the **[60-day RHEL product trial](https://www.redhat.com/en/products/trials)**. Activating that trial entitles you to a self-supported evaluation of Red Hat Satellite alongside RHEL (one active evaluation per product; you must wait 90 days after a prior trial expires before starting another). For longer evaluations, **[contact Red Hat sales](https://www.redhat.com/en/contact)**.
+
 ## Where do I get it?
 Red Hat Satellite is not sold through the self-serve Red Hat Store — it's a layered add-on to a RHEL subscription. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

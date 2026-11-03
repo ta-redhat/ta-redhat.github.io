@@ -11,6 +11,15 @@ OpenShift Kubernetes Engine and OpenShift Container Platform are literally the s
 ## Why do I need it?
 If you need containers running reliably at the infrastructure level — without the built-in developer experience, service mesh, or CI/CD tooling — paying for the full OpenShift Container Platform feature set is unnecessary cost. OpenShift Kubernetes Engine gives you the same security-hardened Kubernetes foundation at a lower price, with a straightforward upgrade path later.
 
+## Can I try it?
+Yes — Kubernetes Engine is the entry-level OpenShift edition, so the same OpenShift try-paths apply:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted OpenShift cluster, no install.
+- **[OpenShift Local](https://developers.redhat.com/products/openshift-local)**: free single-node cluster on your laptop.
+- **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**: self-managed evaluation subscription.
+
+For Kubernetes Engine–specific licensing questions, **[contact Red Hat sales](https://www.redhat.com/en/contact)**.
+
 ## Where do I get it?
 Not sold through the self-serve Red Hat Store. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

@@ -11,6 +11,9 @@ Virtualization Engine provides the same proven VM functionality found in full Op
 ## Why do I need it?
 Migrating off legacy virtualization is a large project on its own, and many teams doing that migration have no near-term need for container orchestration. Virtualization Engine gives you Red Hat's VM management and migration tooling at a price matched to "VMs only," with room to grow into broader OpenShift editions later.
 
+## Can I try it?
+Yes — a **[60-day OpenShift Virtualization Engine trial](https://www.redhat.com/en/products/trials)** is listed on the product trials center (self-supported; includes an additional entitlement to Advanced Cluster Management for Virtualization during the trial). You can also explore OpenShift Virtualization capabilities in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** as part of the hosted OpenShift cluster.
+
 ## Where do I get it?
 Not sold through the self-serve Red Hat Store; a free 60-day self-managed trial is available. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

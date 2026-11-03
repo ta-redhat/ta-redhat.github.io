@@ -14,6 +14,12 @@ Without a dedicated MLOps platform, data science teams stitch together notebooks
 - A consistent, scalable environment to go from experiment to production
 - Governance tooling for agentic AI: tool-access control, tracing, centralized model management
 
+## Can I try it?
+Yes — two main paths:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** / [OpenShift AI on Developer Sandbox](https://www.redhat.com/en/products/trials): 30-day hosted OpenShift AI environment in the browser (no install).
+- **[60-day OpenShift AI self-managed trial](https://www.redhat.com/en/products/trials)**: includes a matching OpenShift Container Platform entitlement if you don't already have a cluster.
+
 ## Where do I get it?
 Red Hat OpenShift AI is not sold through the self-serve Red Hat Store. Its subscription mirrors standard Red Hat OpenShift units (per vCPU or per bare-metal node) and requires an underlying Red Hat OpenShift entitlement. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

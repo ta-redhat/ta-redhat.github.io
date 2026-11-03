@@ -19,6 +19,9 @@ Assembling your own AI platform means stitching together several layers before y
 
 AI Enterprise replaces that assembly work with one supported, pre-integrated platform — most valuable when scaling from a handful of AI experiments to many production workloads.
 
+## Can I try it?
+Yes — a **[60-day Red Hat AI Enterprise trial](https://www.redhat.com/en/products/trials)** is available from the product trials center. It includes access to OpenShift Container Platform and OpenShift AI for the trial period (self-supported; wait 90 days after a prior trial expires before starting another). You can also explore OpenShift AI immediately in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**.
+
 ## Where do I get it?
 Red Hat AI Enterprise is not sold through the self-serve Red Hat Store — it's billed per node as an enterprise subscription. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

@@ -15,6 +15,9 @@ For organizations standardized on Azure, running OpenShift any other way means s
 - Jointly operated by people who know both OpenShift and Azure
 - Full OpenShift feature set with Azure-native procurement and support
 
+## Can I try it?
+ARO isn't offered as a classic no-cost time-boxed trial — it's a **pay-as-you-go** managed service you start from the Azure portal (OpenShift software fees plus Azure infrastructure apply). See the [product trials / pay-as-you-go section](https://www.redhat.com/en/products/trials) and the [ARO product page](https://www.redhat.com/en/technologies/cloud-computing/openshift/azure). For a free hosted OpenShift experience first, use the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30 days, no install).
+
 ## Where do I get it?
 Start from the Azure Portal and select ARO, or get expert help choosing the right OpenShift offering for Azure. Total cost = ARO service fees + Azure infrastructure fees. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact), or go through Azure directly: [https://azure.microsoft.com/en-us/products/openshift](https://azure.microsoft.com/en-us/products/openshift).
 

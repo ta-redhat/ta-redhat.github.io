@@ -11,6 +11,9 @@ The coding assistant is delivered directly inside your editing environment via t
 ## Why do I need it?
 Writing correct, best-practice Ansible YAML from scratch takes real expertise — a common bottleneck as organizations scale automation faster than they can train or hire experienced authors. The coding assistant lowers that barrier: less experienced team members translate intent into working automation immediately, while experienced authors skip repetitive boilerplate.
 
+## Can I try it?
+Yes — the Automation Coding Assistant (Ansible Lightspeed with IBM watsonx Code Assistant, including the Ansible code bot) is included with the **[60-day Ansible Automation Platform trial](https://www.redhat.com/en/products/trials)** — you must also activate the Ansible Lightspeed service after starting the trial. You can also explore Ansible in the browser first via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**.
+
 ## Where do I get it?
 The coding assistant service is included with your Ansible Automation Platform subscription; you only pay separately for usage of your chosen connected LLM provider. If you don't yet have Ansible Automation Platform, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

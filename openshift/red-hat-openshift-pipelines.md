@@ -15,6 +15,9 @@ Bolting a separate CI/CD tool onto OpenShift means managing another system and a
 - Versioned with your code
 - Built for DevSecOps, catching vulnerabilities early — including AI/ML training and delivery pipelines
 
+## Can I try it?
+Yes — OpenShift Pipelines is explicitly included in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30-day hosted cluster, no install). You can also enable Pipelines on **[OpenShift Local](https://developers.redhat.com/products/openshift-local)** or as part of a **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**.
+
 ## Where do I get it?
 Available with any Red Hat OpenShift subscription — install the operator from OperatorHub. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

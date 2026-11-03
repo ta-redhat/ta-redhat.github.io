@@ -11,6 +11,9 @@ Monitoring is powered by the Cluster Monitoring Operator using Prometheus, Alert
 ## Why do I need it?
 Diagnosing issues in a modern distributed application often means hunting across disconnected tools — one for metrics, another for logs, another for traces — before you can even start root-causing the problem. OpenShift Observability collects, correlates, and visualizes all of it in one place using open standards, cutting the time spent jumping between tools.
 
+## Can I try it?
+Yes — Observability components ship with OpenShift, so you can explore them via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**, **[OpenShift Local](https://developers.redhat.com/products/openshift-local)**, or a **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**.
+
 ## Where do I get it?
 Included with Red Hat OpenShift as a set of operators/components you enable as needed. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

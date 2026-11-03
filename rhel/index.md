@@ -21,6 +21,13 @@ It matters most if you're:
 - Standing up AI workloads that need a predictable foundation to scale on
 - Managing infrastructure at scale (hundreds to hundreds of thousands of nodes)
 
+## Can I try it?
+Yes — RHEL has several no-cost paths depending on how hands-on you want to get:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: spin up a RHEL VM in your browser via OpenShift Virtualization — no download or install.
+- **[Red Hat Developer membership](https://developers.redhat.com/products/rhel/overview)**: free personal (up to 16) or business-development (up to 25) entitlements so you can install RHEL yourself; also available via WSL and the Red Hat build of Podman Desktop.
+- **[60-day product trial](https://www.redhat.com/en/products/trials)**: a self-supported evaluation subscription (includes access to Satellite and Lightspeed) for internal proof-of-concept use.
+
 ## Where do I get it?
 RHEL is sold directly through the **Red Hat Store**: [https://www.redhat.com/en/store](https://www.redhat.com/en/store). Current list pricing (1-year term):
 

@@ -11,6 +11,9 @@ Red Hat Operations manages the full lifecycle of your cluster — installation, 
 ## Why do I need it?
 Running OpenShift yourself means your team owns every upgrade, patch, and incident on the platform layer — time and expertise that could go toward your applications instead. OpenShift Dedicated removes that burden: Red Hat's own SRE team runs the platform, so you can focus entirely on building and scaling applications.
 
+## Can I try it?
+Yes — Red Hat offers a **[60-day OpenShift Dedicated trial](https://www.redhat.com/en/products/trials)** cluster you can run in your existing Google Cloud account (fully managed by Red Hat SREs for the trial period). You need a Red Hat account and must wait at least 90 days after a prior Dedicated trial expires before starting another.
+
 ## Where do I get it?
 Not sold through the self-serve Red Hat Store. Purchase directly through Red Hat, via the Google Cloud Marketplace, or **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

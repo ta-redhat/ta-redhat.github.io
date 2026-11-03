@@ -11,6 +11,9 @@ Trusted Profile Analyzer stores and manages SBOMs and cross-references them agai
 ## Why do I need it?
 Over two-thirds of application code today is inherited open source dependencies, and most organizations lack a reliable, continuously updated record of what's in their software or which components carry known vulnerabilities — so risk is often discovered late. Trusted Profile Analyzer gives you a curated, cross-referenced view of your software risk profile across all your code.
 
+## Can I try it?
+Trusted Profile Analyzer is typically evaluated as part of the **[Advanced Developer Suite trial](https://www.redhat.com/en/products/trials)** (60 days) or via a sales-assisted evaluation. Start from the [developers.redhat.com Trusted Profile Analyzer page](https://developers.redhat.com/products/trusted-profile-analyzer), or **[contact Red Hat sales](https://www.redhat.com/en/contact)** if you need a focused proof-of-concept.
+
 ## Where do I get it?
 Available standalone or bundled (with Red Hat Developer Hub and Red Hat Trusted Artifact Signer) as part of **Red Hat Advanced Developer Suite**. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

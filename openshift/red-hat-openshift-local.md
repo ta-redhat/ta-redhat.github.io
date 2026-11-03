@@ -11,6 +11,9 @@ OpenShift Local packages a single-node OpenShift Container Platform cluster that
 ## Why do I need it?
 Developing against a shared, remote cluster for every test iteration is slow and creates contention with other teams — and spinning up cloud infrastructure to test a small change is overkill. OpenShift Local gives each developer their own disposable OpenShift environment on their own machine, to build and iterate quickly before pushing to a shared or production cluster.
 
+## Can I try it?
+Yes — OpenShift Local *is* the try-it path: download the free single-node OpenShift cluster for your laptop from **[developers.redhat.com/products/openshift-local](https://developers.redhat.com/products/openshift-local)** (Linux, macOS, or Windows). For a zero-install alternative, use the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30-day hosted cluster in the browser).
+
 ## Where do I get it?
 Free to download and use for local development/testing (not intended for production use). Download directly: [https://developers.redhat.com/products/openshift-local](https://developers.redhat.com/products/openshift-local).
 

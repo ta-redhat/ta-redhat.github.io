@@ -11,6 +11,9 @@ RHEL AI packages a LLM runtime together with an immutable, image-mode build of R
 ## Why do I need it?
 Not every AI use case justifies a full Kubernetes/OpenShift AI platform — sometimes you just need a capable LLM running reliably on a server or two. RHEL AI gives you a straightforward, cost-efficient way to run a trusted, open source LLM in your own environment — ideal for smaller deployments, edge use cases, or getting started with on-prem generative AI.
 
+## Can I try it?
+RHEL AI is covered under the broader Red Hat AI portfolio on [developers.redhat.com](https://developers.redhat.com/products/red-hat-ai). For a hands-on start, try related inference/OpenShift AI capabilities via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** or the **[AI Enterprise / AI Inference 60-day trials](https://www.redhat.com/en/products/trials)**. For a RHEL AI–specific evaluation, **[contact Red Hat sales](https://www.redhat.com/en/contact)** or check the [product trials center](https://www.redhat.com/en/products/trials) for current offers.
+
 ## Where do I get it?
 Red Hat Enterprise Linux AI is not sold through the self-serve Red Hat Store; it's licensed per accelerator as an enterprise subscription. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

@@ -18,6 +18,9 @@ Some systems can't be upgraded on a vendor's normal release cadence because of:
 
 Without this add-on, those systems go unsupported and exposed once standard support runs out. The Long-Life Add-On keeps critical security fixes flowing on your own timeline, instead of forcing a disruptive upgrade.
 
+## Can I try it?
+There is no standalone public trial for the Long-Life Add-On — it's purchased as an add-on to an existing RHEL subscription. You can evaluate RHEL itself first via the **[60-day RHEL product trial](https://www.redhat.com/en/products/trials)** or **[Developer membership](https://developers.redhat.com/products/rhel/overview)**, then **[contact Red Hat sales](https://www.redhat.com/en/contact)** about Long-Life options for a specific release.
+
 ## Where do I get it?
 This is a layered add-on, not a self-serve purchase — pricing and eligibility depend on your existing subscription tier. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

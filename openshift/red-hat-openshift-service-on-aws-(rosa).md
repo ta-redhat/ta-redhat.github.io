@@ -15,6 +15,9 @@ If you're standardized on AWS and want OpenShift's consistency without managing 
 - Joint Red Hat/AWS support
 - No separate OpenShift installation or upgrade work on your end
 
+## Can I try it?
+ROSA isn't offered as a classic no-cost time-boxed trial — it's a **pay-as-you-go** managed service you can start from the AWS Console (OpenShift software fees plus AWS infrastructure apply; existing AWS committed spend can often be used). See the [product trials / pay-as-you-go section](https://www.redhat.com/en/products/trials) and the [ROSA product page](https://www.redhat.com/en/technologies/cloud-computing/openshift/aws). If you want a free hosted OpenShift experience first, use the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30 days, no install).
+
 ## Where do I get it?
 Purchased directly through the AWS Management Console (not the Red Hat Store). Total cost includes ROSA service fees plus AWS infrastructure fees. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact), or go directly through AWS.
 

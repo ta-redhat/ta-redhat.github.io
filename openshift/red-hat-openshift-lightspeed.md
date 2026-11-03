@@ -11,6 +11,9 @@ OpenShift Lightspeed generates answers using the official OpenShift documentatio
 ## Why do I need it?
 Learning OpenShift's full surface area, or diagnosing why a pod or alert is misbehaving, traditionally means digging through docs or escalating to someone more experienced. OpenShift Lightspeed shortens that loop: ask directly inside the console and get a documented, contextual answer immediately.
 
+## Can I try it?
+OpenShift Lightspeed is built into the OpenShift console, so the practical try-path is to run OpenShift first — via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**, **[OpenShift Local](https://developers.redhat.com/products/openshift-local)**, or a **[60-day OpenShift trial](https://www.redhat.com/en/products/trials)** — then enable Lightspeed where available for your edition. For enterprise enablement details, **[contact Red Hat sales](https://www.redhat.com/en/contact)**.
+
 ## Where do I get it?
 Available through OpenShift OperatorHub; requires OpenShift 4.15+ and your own LLM provider subscription. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

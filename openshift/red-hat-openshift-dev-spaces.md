@@ -11,6 +11,9 @@ Each developer's workspace runs as a container-based pod on OpenShift, defined a
 ## Why do I need it?
 Onboarding a new developer traditionally means hours or days spent installing the right tools and configuration — and subtle environment differences between team members cause hard-to-reproduce bugs. Dev Spaces removes that setup entirely: a standardized, production-like environment ready in minutes, defined once by platform engineers and consumed by every developer without manual configuration.
 
+## Can I try it?
+Yes — OpenShift Dev Spaces is a highlighted path in the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: launch a cloud IDE in the browser on a 30-day hosted OpenShift cluster with no local install. See also the [Dev Spaces developer page](https://developers.redhat.com/products/openshift-dev-spaces).
+
 ## Where do I get it?
 Included with your OpenShift subscription — install via OperatorHub, or try it free in the Developer Sandbox. If you don't yet have OpenShift, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

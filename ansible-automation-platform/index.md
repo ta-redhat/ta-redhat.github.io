@@ -19,6 +19,14 @@ In practice, customers have used it to:
 
 It's most valuable once automation needs span more than one team or use case.
 
+## Can I try it?
+Yes — Ansible Automation Platform has two main no-cost paths:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (also listed on the [product trials center](https://www.redhat.com/en/products/trials)): a 30-day, preconfigured Ansible environment in the browser — no install. Includes enrollment in the Red Hat Developer program.
+- **[60-day product trial](https://www.redhat.com/en/products/trials)**: install the full platform on your own infrastructure (RHEL and Satellite entitlements are included with the trial if needed). The trial also covers Ansible Lightspeed / Automation Coding Assistant (activate that service separately).
+
+Start from the [Ansible developer overview](https://developers.redhat.com/products/ansible/overview) for guided options.
+
 ## Where do I get it?
 Ansible Automation Platform is not sold through the self-serve Red Hat Store — it's an enterprise subscription product. To purchase or get pricing details for your environment, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact). It's also available through Red Hat's partner ecosystem and select cloud marketplaces.
 

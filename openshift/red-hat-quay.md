@@ -11,6 +11,9 @@ Quay continuously analyzes container images for security vulnerabilities as they
 ## Why do I need it?
 Without a dedicated, resilient registry, image storage and distribution becomes a single point of failure and a weak link in your software supply chain. Quay gives you a purpose-built, highly available registry with built-in vulnerability scanning and access control — self-managed or run by Red Hat.
 
+## Can I try it?
+Yes — a **[60-day Red Hat Quay trial](https://www.redhat.com/en/products/trials)** is listed on the product trials center (includes OpenShift or RHEL Server entitlements if you don't already have them). For the hosted path, [Quay.io](https://quay.io/plans/) also offers free public repositories and paid private-repo tiers you can start without a classic product trial.
+
 ## Where do I get it?
 Available as a standalone self-managed subscription, included with OpenShift Platform Plus, or as the managed Quay.io service. Not sold through the self-serve Red Hat Store. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 

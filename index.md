@@ -19,6 +19,15 @@ It matters most if you're:
 - Deploying AI into production
 - Managing exposure to open source vulnerabilities
 
+## Can I try them?
+Yes — Red Hat offers many no-cost ways to evaluate products before buying:
+
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted environment (OpenShift, Ansible Automation Platform, OpenShift AI, Dev Spaces, Pipelines, Serverless, Virtualization, and more) with no install.
+- **[Red Hat Developer membership](https://developers.redhat.com/)**: no-cost product subscriptions for development use, docs, learning paths, and community access.
+- **[Product trials center](https://www.redhat.com/en/products/trials)**: mostly 60-day self-supported trials for RHEL, OpenShift, Ansible, AI Enterprise, AI Inference, OpenShift AI, ACM, ACS, Quay, Developer Hub, Advanced Developer Suite, and others — plus pay-as-you-go managed cloud options (ROSA, ARO).
+
+See each product page's **Can I try it?** section for the specific path that fits that product.
+
 ## Where do I find those products?
 
 - **redhat.com** is the main marketing and sales site — each product (Red Hat Enterprise Linux, OpenShift, Ansible Automation Platform, Red Hat AI, Lightwell, and more) has its own product page there with an overview, pricing/licensing direction, and a path to buy or contact sales. Start at [https://www.redhat.com/en](https://www.redhat.com/en) for the full portfolio, or go directly to the **Red Hat Store** ([https://www.redhat.com/en/store](https://www.redhat.com/en/store)) for self-serve purchases (currently RHEL Server/Workstation and a few other products) or **Contact Sales** ([https://www.redhat.com/en/contact](https://www.redhat.com/en/contact)) for everything else.

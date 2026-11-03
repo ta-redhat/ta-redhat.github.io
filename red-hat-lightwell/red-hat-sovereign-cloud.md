@@ -11,6 +11,9 @@ Sovereign Infrastructure is a reference architecture built on existing Red Hat p
 ## Why do I need it?
 Organizations in regulated industries or jurisdictions with strict data-residency laws face real constraints on where data can be stored and processed — a typical global cloud model can put them at risk of violating those requirements, even unintentionally. Sovereign Cloud keeps the whole stack — infrastructure, operations, and support — verifiably within the required jurisdiction, without sacrificing a modern hybrid cloud/AI platform.
 
+## Can I try it?
+Sovereign Cloud solutions are engagement- and architecture-driven rather than a single downloadable trial. You can still evaluate the underlying Red Hat platforms (RHEL, OpenShift, Ansible) via the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** and **[product trials center](https://www.redhat.com/en/products/trials)**, then **[contact Red Hat sales](https://www.redhat.com/en/contact)** about a sovereignty-focused proof-of-concept.
+
 ## Where do I get it?
 This is a consultative, enterprise engagement rather than a self-serve purchase. **Contact Red Hat sales** to request a consultation: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 
