@@ -17,7 +17,11 @@ Yes — a **[60-day Red Hat AI Inference trial](https://www.redhat.com/en/produc
 ## Where do I get it?
 Red Hat AI Inference is available as a standalone product (licensed per accelerator/GPU) or included within Red Hat AI Enterprise and Red Hat OpenShift AI. It's not sold through the self-serve Red Hat Store. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).
 
+A managed alternative is **[Red Hat AI Inference on IBM Cloud](https://cloud.ibm.com/docs/inference?topic=inference-about)** — a pay-per-token Models-as-a-Service offering (OpenAI-compatible APIs; input/output tokens billed per model) so you can consume foundation models without hosting the inference stack yourself. See also [IBM's Red Hat AI on IBM Cloud overview](https://www.ibm.com/products/redhat-ai).
+
 ## Sources
 
 - [https://www.redhat.com/en/products/ai/inference](https://www.redhat.com/en/products/ai/inference)
 - [https://developers.redhat.com/products/red-hat-ai](https://developers.redhat.com/products/red-hat-ai)
+- [https://cloud.ibm.com/docs/inference?topic=inference-about](https://cloud.ibm.com/docs/inference?topic=inference-about)
+- [https://www.ibm.com/products/redhat-ai](https://www.ibm.com/products/redhat-ai)

@@ -36,10 +36,10 @@
 <h2 id="what-is-it">What is it?</h2>
 <p><strong>Red Hat Enterprise Linux (RHEL) is a commercially supported, enterprise-grade Linux operating system that gives organizations a consistent, secure foundation for running applications across physical servers, virtual machines, private and public clouds, and edge devices.</strong></p>
 <p>RHEL is Red Hat's flagship product and the OS layer underneath most of its other platforms (OpenShift, Ansible Automation Platform, and Red Hat AI all run on or alongside it). Instead of assembling and maintaining your own Linux distribution from open source components, you get a hardened, tested, and certified OS backed by a subscription that includes security patches, bug fixes, technical support, and a predictable multi-year lifecycle. It comes in two main editions — RHEL Server for general production workloads and RHEL for Workstations for high-performance graphics, animation, and scientific computing — and runs across x86, ARM, IBM Power, IBM Z, and IBM LinuxONE hardware.</p>
-<p>The current major version, RHEL 10, adds AI-readiness features, tools to reduce "drift" from container use, and early post-quantum security support, continuing RHEL's pattern of evolving to meet new infrastructure demands (cloud, containers, edge, AI) while keeping a stable, certified core.</p>
+<p>The current major version, RHEL 10 (with updates such as 10.2 alongside RHEL 9.8), adds AI-readiness features, tools to reduce "drift" from container/image-mode use, confidential computing enhancements, and early post-quantum security support — continuing RHEL's pattern of evolving for cloud, containers, edge, and AI while keeping a stable, certified core.</p>
 <div class="section-highlight">
 <h2 id="how-does-it-work">How does it work?</h2>
-<p>You install RHEL on a physical server, virtual machine, or cloud instance (RHEL images are available on AWS, Microsoft Azure, and Google Cloud), or use a pre-built image from a cloud marketplace. Once installed, the system is registered to a Red Hat subscription, which unlocks access to Red Hat's software repositories, security patches, and support. From there, Red Hat handles the ongoing work of testing and certifying updates, issuing security patches (including live kernel patching, so systems rarely need a reboot for critical fixes), and supporting the OS through a standardized lifecycle of full support, maintenance support, and an optional extended-life phase. Built-in tooling like Red Hat Lightspeed provides continuous vulnerability alerts and guidance, and features like image mode and edge-optimized images make it easier to manage consistent, automatically-updating fleets of systems at scale, including at the edge.</p>
+<p>You install RHEL on a physical server, virtual machine, or cloud instance (RHEL images are available on AWS, Microsoft Azure, Google Cloud, and Oracle Cloud Infrastructure), or use a pre-built image from a cloud marketplace / cloud console. Once installed, the system is registered to a Red Hat subscription, which unlocks access to Red Hat's software repositories, security patches, and support. From there, Red Hat handles the ongoing work of testing and certifying updates, issuing security patches (including live kernel patching, so systems rarely need a reboot for critical fixes), and supporting the OS through a standardized lifecycle of full support, maintenance support, and an optional extended-life phase. Built-in tooling like Red Hat Lightspeed provides continuous vulnerability alerts and guidance, and features like image mode and edge-optimized images make it easier to manage consistent, automatically-updating fleets of systems at scale, including at the edge.</p>
 
 </div>
 <h2 id="why-do-i-need-it">Why do I need it?</h2>
@@ -57,7 +57,7 @@
 <p>Yes — RHEL has several no-cost paths depending on how hands-on you want to get:</p>
 <ul>
 <li><strong><a href="https://developers.redhat.com/developer-sandbox">Developer Sandbox</a></strong>: spin up a RHEL VM in your browser via OpenShift Virtualization — no download or install.</li>
-<li><strong><a href="https://developers.redhat.com/products/rhel/overview">Red Hat Developer membership</a></strong>: free personal (up to 16) or business-development (up to 25) entitlements so you can install RHEL yourself; also available via WSL and the Red Hat build of Podman Desktop.</li>
+<li><strong><a href="https://developers.redhat.com/products/rhel/overview">Red Hat Developer membership</a></strong>: free personal (up to 16) or <strong>RHEL for Business Developers</strong> (up to 25 entitlements per registered user in an organization) so you can install RHEL yourself; also available via WSL and the Red Hat build of Podman Desktop.</li>
 <li><strong><a href="https://www.redhat.com/en/products/trials">60-day product trial</a></strong>: a self-supported evaluation subscription (includes access to Satellite and Lightspeed) for internal proof-of-concept use.</li>
 </ul>
 
@@ -77,13 +77,15 @@
 <li><strong>AWS</strong>: <a href="https://aws.amazon.com/marketplace/pp/prodview-aezl6to7jjkao">Red Hat Enterprise Linux (RHEL) for AWS on AWS Marketplace</a> — pay-as-you-go software fee starting around <strong>$0.03/hour</strong> for smaller instance types (e.g., t2.micro, t3.micro, m5.large), scaling up with instance size (e.g., ~$0.362/hour for c3.8xlarge); AWS EC2 compute costs are billed separately.</li>
 <li><strong>Microsoft Azure</strong>: <a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/redhat.rh-rhel?tab=overview">Red Hat Enterprise Linux (RHEL) for Microsoft Azure on Azure Marketplace</a></li>
 <li><strong>Google Cloud</strong>: <a href="https://console.cloud.google.com/marketplace/product/rhel-cloud/rhel-9">Red Hat Enterprise Linux (RHEL 9) on Google Cloud Marketplace</a></li>
+<li><strong>Oracle Cloud Infrastructure (OCI)</strong>: <a href="https://www.oracle.com/cloud/red-hat/">RHEL for OCI</a> is available as a first-party pay-as-you-go offering in the OCI Console (Oracle Universal Credits can cover the RHEL software fee); RHEL subscriptions are also listed on Oracle Cloud Marketplace. See also <a href="https://www.redhat.com/en/partners/oracle">Red Hat's Oracle partner page</a>.</li>
 </ul>
-<p>A free 60-day trial is available for evaluation before purchasing on any of these.</p>
+<p>A free 60-day trial is available for evaluation before purchasing on many of these paths.</p>
 <h2 id="related-products">Related Products</h2>
 <ul>
 <li><a href="red-hat-satellite.html">Red Hat Satellite</a> — patch, provisioning, and configuration management add-on for managing a RHEL fleet at scale</li>
 <li><a href="red-hat-lightspeed-for-red-hat-enterprise-linux.html">Red Hat Lightspeed for Red Hat Enterprise Linux</a> — proactive, AI-powered monitoring included with every RHEL subscription (formerly Red Hat Insights)</li>
 <li><a href="red-hat-enterprise-linux-long-life-add-on.html">Red Hat Enterprise Linux Long-Life Add-On</a> — yearly add-on for indefinite, no-end-date support on a specific RHEL release</li>
+<li><a href="red-hat-device-edge.html">Red Hat Device Edge</a> — edge-optimized RHEL plus MicroShift (lightweight Kubernetes from OpenShift) and Edge Manager for resource-constrained devices</li>
 </ul>
 <h2 id="learn-more">Learn more</h2>
 <p>Red Hat's <a href="https://www.redhat.com/en/topics">Topics</a> index groups its educational content by subject. Here are the topics that relate most directly to RHEL, and a selection of articles worth reading.</p>
@@ -122,6 +124,8 @@
 <li><a href="https://aws.amazon.com/marketplace/pp/prodview-aezl6to7jjkao">https://aws.amazon.com/marketplace/pp/prodview-aezl6to7jjkao</a></li>
 <li><a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/redhat.rh-rhel?tab=overview">https://azuremarketplace.microsoft.com/en-us/marketplace/apps/redhat.rh-rhel?tab=overview</a></li>
 <li><a href="https://console.cloud.google.com/marketplace/product/rhel-cloud/rhel-9">https://console.cloud.google.com/marketplace/product/rhel-cloud/rhel-9</a></li>
+<li><a href="https://www.oracle.com/cloud/red-hat/">https://www.oracle.com/cloud/red-hat/</a></li>
+<li><a href="https://www.redhat.com/en/partners/oracle">https://www.redhat.com/en/partners/oracle</a></li>
 <li><a href="https://www.redhat.com/en/topics">https://www.redhat.com/en/topics</a></li>
 </ul>
     </div>
@@ -131,6 +135,7 @@
         <li><a href="https://www.redhat.com/en/technologies/management/satellite">Red Hat Satellite</a></li>
         <li><a href="https://www.redhat.com/en/resources/red-hat-enterprise-linux-subscription-guide">Red Hat Lightspeed for Red Hat Enterprise Linux</a></li>
         <li><a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/support-add-ons">Red Hat Enterprise Linux Long-Life Add-On</a></li>
+        <li><a href="https://www.redhat.com/en/technologies/device-edge">Red Hat Device Edge</a></li>
       </ul>
     </aside>
   </div>

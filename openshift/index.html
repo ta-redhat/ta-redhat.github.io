@@ -34,11 +34,11 @@
     <div class="page-main">
 <h1 id="red-hat-openshift">Red Hat OpenShift</h1>
 <h2 id="what-is-it">What is it?</h2>
-<p><strong>Red Hat OpenShift is an enterprise application platform, built on Kubernetes, for building, deploying, running, and modernizing containerized applications and AI workloads across hybrid cloud environments.</strong></p>
-<p>OpenShift takes open source Kubernetes and wraps it with the security, management tooling, developer experience, and vendor support an enterprise needs to run it in production at scale. It covers the whole application lifecycle — from building new cloud-native apps, to modernizing (rehosting, re-platforming, or refactoring) existing ones, to migrating traditional virtual machines onto the same platform, to deploying and managing predictive and generative AI models via Red Hat OpenShift AI. It's offered in several forms: fully managed cloud services on partner platforms (e.g., Google Cloud), and self-managed editions ranging from an entry-level Kubernetes container runtime up to an "Advanced" tier with multicluster security and management for large, complex environments — plus a VM-only edition for organizations focused purely on virtual machine migration.</p>
+<p><strong>Red Hat OpenShift is an enterprise application platform, built on Kubernetes, for building, deploying, running, and modernizing containerized applications, virtual machines, and AI/agentic workloads across hybrid cloud environments.</strong></p>
+<p>OpenShift takes open source Kubernetes and wraps it with the security, management tooling, developer experience, and vendor support an enterprise needs to run it in production at scale. It covers the whole application lifecycle — from building new cloud-native apps, to modernizing (rehosting, re-platforming, or refactoring) existing ones, to migrating traditional virtual machines onto the same platform, to deploying and managing predictive, generative, and agentic AI via Red Hat OpenShift AI. The current major line, <strong>OpenShift 5</strong>, emphasizes agentic application capabilities, stronger security controls, and a more predictable release cadence. It's offered as fully managed cloud services on partner platforms (AWS, Azure, Google Cloud, IBM Cloud) and as self-managed editions ranging from an entry-level Kubernetes runtime up to an "Advanced" tier with multicluster security and management — plus a VM-only edition for organizations focused purely on virtual machine migration.</p>
 <div class="section-highlight">
 <h2 id="how-does-it-work">How does it work?</h2>
-<p>At its core, OpenShift runs your applications as containers orchestrated by Kubernetes, which automatically handles scheduling, scaling, networking, and recovery for those workloads across a cluster of machines. Red Hat adds a management console, built-in security controls, and a set of "operators" — add-on components you can enable from a single console to extend the platform, such as OpenShift GitOps and Pipelines for CI/CD, OpenShift Service Mesh and Serverless for microservices/infrastructure management, and OpenShift Observability for real-time monitoring. You can run OpenShift yourself (self-managed) on your own infrastructure or cloud, or let Red Hat/a cloud partner manage it for you as a hosted service — either way, the experience and tooling stay consistent, so teams use the same workflows regardless of where a given cluster lives.</p>
+<p>At its core, OpenShift runs your applications as containers orchestrated by Kubernetes, which automatically handles scheduling, scaling, networking, and recovery for those workloads across a cluster of machines. Red Hat adds a management console, built-in security controls, and a set of "operators" — add-on components you can enable from a single console to extend the platform, such as OpenShift GitOps and Pipelines for CI/CD, OpenShift Service Mesh and Serverless for microservices/infrastructure management, and OpenShift Observability / Lightspeed for monitoring and in-console assistance. Security is designed into the platform (not bolted on later): short-lived identities and conditional authorization, stronger tenant isolation (user-defined networking, hosted control planes, sandboxed containers), integrity checks, confidential computing, and early post-quantum cryptography options. You can run OpenShift yourself (self-managed) or let Red Hat/a cloud partner manage it — the experience and tooling stay consistent either way. Red Hat Advanced Developer Suite can also pipe Lightwell remediations into OpenShift delivery workflows so approved dependency fixes move toward production with fewer handoffs.</p>
 
 </div>
 <h2 id="why-do-i-need-it">Why do I need it?</h2>
@@ -47,7 +47,7 @@
 <ul>
 <li>Consolidate multiple application types (containers and VMs) onto one platform</li>
 <li>Deploy AI/agentic workloads consistently across hybrid cloud</li>
-<li>Get built-in CI/CD and observability instead of assembling it from scratch</li>
+<li>Get built-in CI/CD, observability, and stronger identity/tenant isolation instead of assembling it from scratch</li>
 </ul>
 <div class="section-highlight">
 <h2 id="can-i-try-it">Can I try it?</h2>
@@ -56,14 +56,14 @@
 <li><strong><a href="https://developers.redhat.com/developer-sandbox">Developer Sandbox</a></strong>: 30-day hosted minimal OpenShift cluster in the browser (includes Pipelines, Dev Spaces, Serverless, Virtualization, OpenShift AI, and more) — no install.</li>
 <li><strong><a href="https://developers.redhat.com/products/openshift-local">OpenShift Local</a></strong>: free single-node OpenShift cluster you run on your laptop (Linux, macOS, or Windows).</li>
 <li><strong><a href="https://www.redhat.com/en/products/trials">60-day OpenShift Container Platform trial</a></strong>: self-supported subscription to install and evaluate on your own infrastructure.</li>
-<li>Managed editions also offer evaluation paths (OpenShift Dedicated trial; ROSA/ARO pay-as-you-go) — see those product pages and the <a href="https://www.redhat.com/en/products/trials">product trials center</a>.</li>
+<li>Managed editions also offer evaluation paths (OpenShift Dedicated trial; ROSA/ARO/IBM Cloud pay-as-you-go) — see those product pages and the <a href="https://www.redhat.com/en/products/trials">product trials center</a>.</li>
 </ul>
 <p>Start from the <a href="https://developers.redhat.com/products/openshift">OpenShift developer page</a>.</p>
 
 </div>
 <h2 id="where-do-i-get-it">Where do I get it?</h2>
-<p>OpenShift is not sold through the self-serve Red Hat Store — purchasing typically goes through a sales conversation or a cloud marketplace. To get started, you can <strong>contact Red Hat sales</strong>: <a href="https://www.redhat.com/en/contact">https://www.redhat.com/en/contact</a>, purchase through a <strong>cloud marketplace</strong> (OpenShift is available as a managed service on partner clouds such as Google Cloud), or work through a Red Hat partner. No-cost trials and pay-as-you-go options are also available for evaluation before committing to a subscription.</p>
-<p>Red Hat publishes a central <a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/pricing"><strong>OpenShift pricing comparison page</strong></a> covering all the managed cloud editions side by side; reserved-instance pricing starts as low as <strong>$0.076/hour</strong> (per 4 vCPU, 3-year contract). See each managed edition's own page in this project (ROSA, ARO, OpenShift Dedicated) for the specific published rates.</p>
+<p>OpenShift is not sold through the self-serve Red Hat Store — purchasing typically goes through a sales conversation or a cloud marketplace. To get started, you can <strong>contact Red Hat sales</strong>: <a href="https://www.redhat.com/en/contact">https://www.redhat.com/en/contact</a>, purchase through a <strong>cloud marketplace</strong> (managed OpenShift on AWS, Azure, Google Cloud, or IBM Cloud), or work through a Red Hat partner. No-cost trials and pay-as-you-go options are also available for evaluation before committing to a subscription.</p>
+<p>Red Hat publishes a central <a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/pricing"><strong>OpenShift pricing comparison page</strong></a> covering all the managed cloud editions side by side; reserved-instance pricing starts as low as <strong>$0.076/hour</strong> (per 4 vCPU, 3-year contract). See each managed edition's own page in this project (ROSA, ARO, OpenShift Dedicated, OpenShift on IBM Cloud) for the specific published rates.</p>
 <h2 id="related-products">Related Products</h2>
 <p>OpenShift has by far the largest ecosystem of related products of anything in this project — editions, managed-service variants, bundled capabilities, and standalone tools that extend it. Grouped for clarity:</p>
 <p><strong>Editions &amp; managed-service variants</strong></p>
@@ -74,6 +74,7 @@
 <li><a href="red-hat-openshift-dedicated.html">Red Hat OpenShift Dedicated</a> — fully managed by Red Hat on AWS or Google Cloud</li>
 <li><a href="red-hat-openshift-service-on-aws-(rosa).html">Red Hat OpenShift Service on AWS (ROSA)</a> — native, jointly managed AWS service</li>
 <li><a href="azure-red-hat-openshift-(aro).html">Azure Red Hat OpenShift (ARO)</a> — native, jointly managed Azure service</li>
+<li><a href="red-hat-openshift-on-ibm-cloud.html">Red Hat OpenShift on IBM Cloud</a> — fully managed OpenShift on IBM Cloud (99.99% SLA)</li>
 </ul>
 <p><strong>Bundled capabilities (included with OpenShift)</strong></p>
 <ul>
@@ -99,10 +100,11 @@
 <li><a href="red-hat-trusted-profile-analyzer.html">Red Hat Trusted Profile Analyzer</a> — SBOM/CVE/VEX risk analysis</li>
 <li><a href="red-hat-trusted-artifact-signer.html">Red Hat Trusted Artifact Signer</a> — cryptographic artifact signing/verification</li>
 </ul>
-<p><strong>Local development &amp; AI assistance</strong></p>
+<p><strong>Local development, edge &amp; AI assistance</strong></p>
 <ul>
 <li><a href="red-hat-openshift-local.html">Red Hat OpenShift Local</a> — free, single-node OpenShift cluster for your laptop</li>
 <li><a href="red-hat-openshift-lightspeed.html">Red Hat OpenShift Lightspeed</a> — generative AI assistant built into the OpenShift console</li>
+<li><strong>Red Hat Device Edge</strong> — edge-optimized RHEL + MicroShift (lightweight Kubernetes from OpenShift) for constrained devices; fully documented under <a href="../rhel/red-hat-device-edge.html"><code>rhel/red-hat-device-edge.md</code></a></li>
 </ul>
 <h2 id="learn-more">Learn more</h2>
 <p>Red Hat's <a href="https://www.redhat.com/en/topics">Topics</a> index groups its educational content by subject. OpenShift is, by far, the largest cluster of related topics — covering containers, Kubernetes, cloud-native development, and the broader hybrid cloud platform ecosystem.</p>
@@ -165,6 +167,7 @@
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/dedicated">Red Hat OpenShift Dedicated</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/aws">Red Hat OpenShift Service on AWS (ROSA)</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/azure">Azure Red Hat OpenShift (ARO)</a></li>
+        <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/ibm">Red Hat OpenShift on IBM Cloud</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization">Red Hat OpenShift Virtualization</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/gitops">Red Hat OpenShift GitOps</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/pipelines">Red Hat OpenShift Pipelines</a></li>
@@ -182,6 +185,7 @@
         <li><a href="https://developers.redhat.com/products/trusted-artifact-signer">Red Hat Trusted Artifact Signer</a></li>
         <li><a href="https://developers.redhat.com/products/openshift-local">Red Hat OpenShift Local</a></li>
         <li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/lightspeed">Red Hat OpenShift Lightspeed</a></li>
+        <li><a href="https://www.redhat.com/en/technologies/device-edge">Red Hat Device Edge</a></li>
       </ul>
     </aside>
   </div>

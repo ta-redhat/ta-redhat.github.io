@@ -46,11 +46,14 @@ Ansible Automation Platform is not sold through the self-serve Red Hat Store —
 
 - **$19,250 per 12 months** per 100-node pack
 
+On **Microsoft Azure**, Ansible Automation Platform is also available as a managed application and as self-managed deployments billed through Azure Marketplace (counts toward Microsoft Azure Consumption Commitment). See [Ansible Automation Platform on Microsoft Azure](<ansible-automation-platform-on-microsoft-azure.md>).
+
 ## Related Products
 
 - [Event-Driven Ansible](<event-driven-ansible.md>) — included capability that turns monitoring/observability events into automated remediation actions
 - [Red Hat Lightspeed for Automation](<red-hat-lightspeed-for-automation.md>) — proactive health, security, and performance monitoring for your Ansible Automation Platform infrastructure
 - [Red Hat Automation Coding Assistant](<red-hat-automation-coding-assistant.md>) — generative AI service (formerly branded Ansible Lightspeed) that writes Ansible YAML/playbooks from natural-language prompts
+- [Ansible Automation Platform on Microsoft Azure](<ansible-automation-platform-on-microsoft-azure.md>) — managed or self-managed Ansible on Azure, purchased via Azure Marketplace
 
 ## Learn more
 Red Hat's [Topics](https://www.redhat.com/en/topics) index groups its educational content by subject. Ansible Automation Platform maps to a single topic covering automation broadly.
