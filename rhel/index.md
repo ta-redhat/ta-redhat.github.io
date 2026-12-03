@@ -22,11 +22,13 @@ It matters most if you're:
 - Managing infrastructure at scale (hundreds to hundreds of thousands of nodes)
 
 ## Can I try it?
-Yes — RHEL has several no-cost paths depending on how hands-on you want to get:
+Yes — RHEL has several no-cost paths depending on how hands-on you want to get (full list on the [RHEL developer download page](https://developers.redhat.com/products/rhel/download)):
 
 - **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: spin up a RHEL VM in your browser via OpenShift Virtualization — no download or install.
-- **[Red Hat Developer membership](https://developers.redhat.com/products/rhel/overview)**: free personal (up to 16) or **RHEL for Business Developers** (up to 25 entitlements per registered user in an organization) so you can install RHEL yourself; also available via WSL and the Red Hat build of Podman Desktop.
-- **[60-day product trial](https://www.redhat.com/en/products/trials)**: a self-supported evaluation subscription (includes access to Satellite and Lightspeed) for internal proof-of-concept use.
+- **[RHEL open lab](https://www.redhat.com/en/interactive-labs/enterprise-linux)**: lightweight browser lab with no structured instruction — explore a live RHEL system immediately.
+- **[ISO / WSL downloads](https://developers.redhat.com/products/rhel/download)**: boot and DVD ISOs plus Windows Subsystem for Linux (WSL2) images via **[Red Hat Developer membership](https://developers.redhat.com/products/rhel/overview)** — free personal (up to 16) or **RHEL for Business Developers** (up to 25 entitlements per registered user).
+- **[Red Hat build of Podman Desktop](https://developers.redhat.com/products/podman-desktop/download)**: run RHEL as a VM (or image-mode container) on your laptop.
+- **[60-day product trial](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux/server/trial)** ([all product trials](https://www.redhat.com/en/products/trials)): a self-supported evaluation subscription (includes access to Satellite and Lightspeed) for internal proof-of-concept use.
 
 ## Where do I get it?
 RHEL is sold directly through the **Red Hat Store**: [https://www.redhat.com/en/store](https://www.redhat.com/en/store). Current list pricing (1-year term):
@@ -82,6 +84,9 @@ Red Hat's [Topics](https://www.redhat.com/en/topics) index groups its educationa
 ## Sources
 
 - [https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
+- [https://developers.redhat.com/products/rhel/download](https://developers.redhat.com/products/rhel/download)
+- [https://developers.redhat.com/products/podman-desktop/download](https://developers.redhat.com/products/podman-desktop/download)
+- [https://www.redhat.com/en/interactive-labs/enterprise-linux](https://www.redhat.com/en/interactive-labs/enterprise-linux)
 - [https://www.redhat.com/en/store](https://www.redhat.com/en/store)
 - [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact)
 - [https://aws.amazon.com/marketplace/pp/prodview-aezl6to7jjkao](https://aws.amazon.com/marketplace/pp/prodview-aezl6to7jjkao)

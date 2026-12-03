@@ -18,14 +18,14 @@ It's particularly valuable if you need to:
 - Get built-in CI/CD, observability, and stronger identity/tenant isolation instead of assembling it from scratch
 
 ## Can I try it?
-Yes — OpenShift has several no-cost and low-friction paths:
+Yes — OpenShift has several no-cost and low-friction paths (central hub: [OpenShift developer download / try](https://developers.redhat.com/products/openshift/download)):
 
 - **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: 30-day hosted minimal OpenShift cluster in the browser (includes Pipelines, Dev Spaces, Serverless, Virtualization, OpenShift AI, and more) — no install.
 - **[OpenShift Local](https://developers.redhat.com/products/openshift-local)**: free single-node OpenShift cluster you run on your laptop (Linux, macOS, or Windows).
-- **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**: self-supported subscription to install and evaluate on your own infrastructure.
-- Managed editions also offer evaluation paths (OpenShift Dedicated trial; ROSA/ARO/IBM Cloud pay-as-you-go) — see those product pages and the [product trials center](https://www.redhat.com/en/products/trials).
+- **[60-day OpenShift Container Platform trial](https://www.redhat.com/en/products/trials)**: self-supported subscription to install and evaluate on your own infrastructure (Virtualization Engine, ACM, ACS, Quay, and OpenShift Data Foundation 60-day trials are listed on the same download hub).
+- **Managed cloud trials**: [ROSA 8-hour no-cost hands-on](https://www.redhat.com/en/technologies/cloud-computing/openshift/rosa-hands-on) in a Red Hat–owned environment; [OpenShift Dedicated 60-day trial](https://www.redhat.com/en/products/trials) on Google Cloud; ARO/IBM Cloud are pay-as-you-go — see those product pages.
 
-Start from the [OpenShift developer page](https://developers.redhat.com/products/openshift).
+Start from the [OpenShift developer page](https://developers.redhat.com/products/openshift) or the [download / try hub](https://developers.redhat.com/products/openshift/download).
 
 ## Where do I get it?
 OpenShift is not sold through the self-serve Red Hat Store — purchasing typically goes through a sales conversation or a cloud marketplace. To get started, you can **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact), purchase through a **cloud marketplace** (managed OpenShift on AWS, Azure, Google Cloud, or IBM Cloud), or work through a Red Hat partner. No-cost trials and pay-as-you-go options are also available for evaluation before committing to a subscription.
@@ -54,7 +54,7 @@ OpenShift has by far the largest ecosystem of related products of anything in th
 - [Red Hat OpenShift Serverless](<red-hat-openshift-serverless.md>) — Knative-based event-driven/scale-to-zero apps
 - [Red Hat OpenShift Observability](<red-hat-openshift-observability.md>) — unified monitoring, logging, and tracing
 - [Red Hat OpenShift Dev Spaces](<red-hat-openshift-dev-spaces.md>) — browser-based cloud development environments
-- **Red Hat OpenShift AI** — AI/ML model and agent lifecycle platform; fully documented under [`red-hat-ai/red-hat-openshift-ai.md`](<../red-hat-ai/red-hat-openshift-ai.md>) since it's also a core Red Hat AI product
+- **Red Hat OpenShift AI** — AI/ML model and agent lifecycle platform; fully documented under [Red Hat OpenShift AI](<../red-hat-ai/red-hat-openshift-ai.md>) since it's also a core Red Hat AI product
 
 **Fleet management & security (Platform Plus components, also available standalone)**
 
@@ -73,7 +73,7 @@ OpenShift has by far the largest ecosystem of related products of anything in th
 
 - [Red Hat OpenShift Local](<red-hat-openshift-local.md>) — free, single-node OpenShift cluster for your laptop
 - [Red Hat OpenShift Lightspeed](<red-hat-openshift-lightspeed.md>) — generative AI assistant built into the OpenShift console
-- **Red Hat Device Edge** — edge-optimized RHEL + MicroShift (lightweight Kubernetes from OpenShift) for constrained devices; fully documented under [`rhel/red-hat-device-edge.md`](<../rhel/red-hat-device-edge.md>)
+- **Red Hat Device Edge** — edge-optimized RHEL + MicroShift (lightweight Kubernetes from OpenShift) for constrained devices; fully documented under [Red Hat Device Edge](<../rhel/red-hat-device-edge.md>)
 
 ## Learn more
 Red Hat's [Topics](https://www.redhat.com/en/topics) index groups its educational content by subject. OpenShift is, by far, the largest cluster of related topics — covering containers, Kubernetes, cloud-native development, and the broader hybrid cloud platform ecosystem.
@@ -118,5 +118,6 @@ Red Hat's [Topics](https://www.redhat.com/en/topics) index groups its educationa
 ## Sources
 
 - [https://www.redhat.com/en/technologies/cloud-computing/openshift](https://www.redhat.com/en/technologies/cloud-computing/openshift)
+- [https://developers.redhat.com/products/openshift/download](https://developers.redhat.com/products/openshift/download)
 - [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact)
 - [https://www.redhat.com/en/topics](https://www.redhat.com/en/topics)

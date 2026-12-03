@@ -26,8 +26,8 @@ Lightwell is not sold through the self-serve Red Hat Store — Red Hat's own gui
 
 - [Red Hat Sovereign Cloud](<red-hat-sovereign-cloud.md>) — digital sovereignty solutions built on Red Hat's hybrid cloud portfolio, mentioned alongside Lightwell in Red Hat's security ecosystem
 - [Red Hat Hardened Images](<red-hat-hardened-images.md>) — free, pre-hardened container image catalog that complements Lightwell's dependency remediation focus
-- **Red Hat Enterprise Linux Long-Life Add-On** — yearly add-on for indefinite RHEL support; see the full writeup in [`rhel/red-hat-enterprise-linux-long-life-add-on.md`](<../rhel/red-hat-enterprise-linux-long-life-add-on.md>)
-- **Red Hat Advanced Developer Suite** — bundles developer/platform-engineering tools and explicitly pipes Lightwell's patches into automated deployment pipelines; see the full writeup in [`openshift/red-hat-advanced-developer-suite.md`](<../openshift/red-hat-advanced-developer-suite.md>)
+- **Red Hat Enterprise Linux Long-Life Add-On** — yearly add-on for indefinite RHEL support; see the full writeup under [Red Hat Enterprise Linux Long-Life Add-On](<../rhel/red-hat-enterprise-linux-long-life-add-on.md>)
+- **Red Hat Advanced Developer Suite** — bundles developer/platform-engineering tools and explicitly pipes Lightwell's patches into automated deployment pipelines; see the full writeup under [Red Hat Advanced Developer Suite](<../openshift/red-hat-advanced-developer-suite.md>)
 
 ## Learn more
 Red Hat's [Topics](https://www.redhat.com/en/topics) index doesn't have a topic dedicated to Lightwell itself (it's a newer, narrowly-scoped product). The closest match is **Security** — specifically its software supply chain, vulnerability, and patch-management content, which overlaps directly with what Lightwell does (it's also listed under RHEL, since it's shared ground between the OS and this dependency-remediation service).

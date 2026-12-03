@@ -17,7 +17,7 @@ Managing clusters individually — provisioning, patching, securing, and deployi
 - Reduce operational overhead and the cognitive load of tracking what's running where
 
 ## Can I try it?
-Yes — a **[60-day Advanced Cluster Management trial](https://www.redhat.com/en/products/trials)** is available from the product trials center (self-supported subscription). You need a Red Hat account and must wait at least 90 days after a prior ACM trial expires before starting another.
+Yes — a **[60-day Advanced Cluster Management trial](https://www.redhat.com/en/products/trials)** is available from the product trials center (also listed on the [OpenShift developer download page](https://developers.redhat.com/products/openshift/download)). You need a Red Hat account and must wait at least 90 days after a prior ACM trial expires before starting another. For a free OpenShift platform preview first, use the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**.
 
 ## Where do I get it?
 Included with Red Hat OpenShift Platform Plus; also available standalone or on-demand via AWS Marketplace. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact).

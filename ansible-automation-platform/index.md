@@ -20,12 +20,14 @@ In practice, customers have used it to:
 It's most valuable once automation needs span more than one team or use case.
 
 ## Can I try it?
-Yes — Ansible Automation Platform has two main no-cost paths:
+Yes — Ansible Automation Platform has several no-cost paths (hub: [Ansible developer download / try](https://developers.redhat.com/products/ansible/download)):
 
 - **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (also listed on the [product trials center](https://www.redhat.com/en/products/trials)): a 30-day, preconfigured Ansible environment in the browser — no install. Includes enrollment in the Red Hat Developer program.
+- **[Developer downloads](https://developers.redhat.com/products/ansible/download)**: no-cost Ansible Automation Platform containerized / setup bundles (current and prior releases) for local install with a Red Hat Developer membership.
 - **[60-day product trial](https://www.redhat.com/en/products/trials)**: install the full platform on your own infrastructure (RHEL and Satellite entitlements are included with the trial if needed). The trial also covers Ansible Lightspeed / Automation Coding Assistant (activate that service separately).
+- **Cloud marketplace paths** (self-managed or managed; billed through the cloud account): Azure, AWS, and **[GCP Marketplace](https://developers.redhat.com/products/ansible/download)** — see Where below and the Azure product page.
 
-Start from the [Ansible developer overview](https://developers.redhat.com/products/ansible/overview) for guided options.
+Start from the [Ansible developer overview](https://developers.redhat.com/products/ansible/overview) or the [download / try hub](https://developers.redhat.com/products/ansible/download).
 
 ## Where do I get it?
 Ansible Automation Platform is not sold through the self-serve Red Hat Store — it's an enterprise subscription product. To purchase or get pricing details for your environment, **contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact). It's also available through Red Hat's partner ecosystem and select cloud marketplaces.
@@ -47,6 +49,8 @@ Ansible Automation Platform is not sold through the self-serve Red Hat Store —
 - **$19,250 per 12 months** per 100-node pack
 
 On **Microsoft Azure**, Ansible Automation Platform is also available as a managed application and as self-managed deployments billed through Azure Marketplace (counts toward Microsoft Azure Consumption Commitment). See [Ansible Automation Platform on Microsoft Azure](<ansible-automation-platform-on-microsoft-azure.md>).
+
+On **Google Cloud**, self-managed Ansible Automation Platform is listed via [GCP Marketplace](https://developers.redhat.com/products/ansible/download) (same developer download hub that links Azure and AWS marketplace paths).
 
 ## Related Products
 
@@ -78,5 +82,6 @@ Red Hat's [Topics](https://www.redhat.com/en/topics) index groups its educationa
 ## Sources
 
 - [https://www.redhat.com/en/technologies/management/ansible](https://www.redhat.com/en/technologies/management/ansible)
+- [https://developers.redhat.com/products/ansible/download](https://developers.redhat.com/products/ansible/download)
 - [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact)
 - [https://www.redhat.com/en/topics](https://www.redhat.com/en/topics)

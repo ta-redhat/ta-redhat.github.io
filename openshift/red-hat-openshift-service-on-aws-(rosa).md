@@ -16,7 +16,11 @@ If you're standardized on AWS and want OpenShift's consistency without managing 
 - No separate OpenShift installation or upgrade work on your end
 
 ## Can I try it?
-ROSA isn't offered as a classic no-cost time-boxed trial — it's a **pay-as-you-go** managed service you can start from the AWS Console (OpenShift software fees plus AWS infrastructure apply; existing AWS committed spend can often be used). See the [product trials / pay-as-you-go section](https://www.redhat.com/en/products/trials) and the [ROSA product page](https://www.redhat.com/en/technologies/cloud-computing/openshift/aws). If you want a free hosted OpenShift experience first, use the **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)** (30 days, no install).
+Yes — several paths, depending on how close to production AWS you want to get:
+
+- **[ROSA hands-on experience](https://www.redhat.com/en/technologies/cloud-computing/openshift/rosa-hands-on)** (also listed on the [OpenShift developer download page](https://developers.redhat.com/products/openshift/download) and the [product trials center](https://www.redhat.com/en/products/trials)): no-cost access to a ROSA cluster in a **Red Hat–owned demo environment for 8 hours** — one-click deploy, guided content, no AWS account required; up to 3 launches per Red Hat account.
+- **Pay-as-you-go** from the AWS Console: start a real ROSA cluster in your own account (OpenShift software fees plus AWS infrastructure apply; existing AWS committed spend can often be used). See the [ROSA product page](https://www.redhat.com/en/technologies/cloud-computing/openshift/aws).
+- **[Developer Sandbox](https://developers.redhat.com/developer-sandbox)**: free 30-day hosted OpenShift preview if you want a browser-based OpenShift experience first (not ROSA-specific).
 
 ## Where do I get it?
 Purchased directly through the AWS Management Console (not the Red Hat Store). Total cost includes ROSA service fees plus AWS infrastructure fees. **Contact Red Hat sales**: [https://www.redhat.com/en/contact](https://www.redhat.com/en/contact), or go directly through AWS.
@@ -27,3 +31,5 @@ Purchased directly through the AWS Management Console (not the Red Hat Store). T
 
 - [https://www.redhat.com/en/technologies/cloud-computing/openshift/aws](https://www.redhat.com/en/technologies/cloud-computing/openshift/aws)
 - [https://www.redhat.com/en/technologies/cloud-computing/openshift/aws/faq](https://www.redhat.com/en/technologies/cloud-computing/openshift/aws/faq)
+- [https://www.redhat.com/en/technologies/cloud-computing/openshift/rosa-hands-on](https://www.redhat.com/en/technologies/cloud-computing/openshift/rosa-hands-on)
+- [https://developers.redhat.com/products/openshift/download](https://developers.redhat.com/products/openshift/download)
